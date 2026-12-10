@@ -9,6 +9,7 @@ categories = ["algorithms", "cryptography"]
 readme = "README.md"
 license = "ISC"
 repository = "https://github.com/jedisct1/rust-sthash"
+include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [dependencies]
 byteorder = "1.5.0"
